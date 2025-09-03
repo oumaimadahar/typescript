@@ -1,0 +1,4 @@
+node_modules/
+.bin/
+*.js           # Ignorer tous les fichiers JavaScript
+package-lock.json  # Ignorer le fichier package-lock
